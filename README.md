@@ -111,4 +111,4 @@ B.Tech in Computer Science student at **Lovely Professional University** (Expect
 - **Portfolio:** https://praveen-ray.vercel.app/
 - **LinkedIn:** https://www.linkedin.com/in/praveen-ray
 - **Email:** praveenray947@gmail.com
-- **Codolio:** `raypraveen47`
+- **Codolio:** https://codolio.com/profile/raypraveen47
