@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://praveen-ray.vercel.app/">Portfolio</a> •
   <a href="https://www.linkedin.com/in/praveen-ray">LinkedIn</a> •
-  <a href="https://canvix-ai-lilac.vercel.app/">CanvixAI Live</a> •
+  <a href="https://codolio.com/profile/raypraveen47">Codolio</a> •
   <a href="mailto:praveenray947@gmail.com">praveenray947@gmail.com</a>
 </p>
 
@@ -51,7 +51,7 @@ B.Tech in Computer Science student at **Lovely Professional University** (Expect
 ## Featured Projects
 
 ### CanvixAI (`AgentCanvas`) — Generative UI & Design System Sandbox
-*Nov 2026 – Dec 2026* | [Live Demo](https://canvix-ai-lilac.vercel.app/)
+*Nov 2026 – Dec 2026* | [Live Demo](https://agentcanvasai-qml7.onrender.com/)
 - Engineered a natural-language-to-UI web application that streams user prompts into **Zod-validated, production-ready React/TSX components** with real-time error recovery and regeneration controls.
 - Architected a multi-theme **W3C design token system** supporting Light and Dark modes alongside automated **WCAG 2.2 AA contrast validation**, keyboard navigation, and one-click TSX code export.
 - Implemented production SaaS user flows including **Google/Apple OAuth authentication (Clerk)** and structured billing interfaces for end-to-end usability.
@@ -59,7 +59,7 @@ B.Tech in Computer Science student at **Lovely Professional University** (Expect
 - **Tech Stack:** `React` `TypeScript` `Vite` `Tailwind CSS` `Gemini API` `Zod` `Clerk` `Figma` `Git` `Render` `Vercel`
 
 ### Digital Legacy AI — High-Trust AI Vault & Memory Platform
-*Oct 2026 – Nov 2026*
+*Oct 2026 – Nov 2026* | [Live Demo](https://digitallagacy-ai-68xp.onrender.com/)
 - Spearheaded the end-to-end product design of an AI-powered digital legacy platform in Figma, enabling users to securely archive memories, curate vital documents with **LegacyLens AI**, and configure milestone-based beneficiary transfers.
 - Established **Human-in-the-Loop (HITL) verification gates**, transparent AI curation previews, and irreversible-action confirmation flows to build user trust around sensitive personal data.
 - Translated Figma Auto Layout wireframes and semantic design tokens directly into a responsive **React and TypeScript** web application deployed on Render.
